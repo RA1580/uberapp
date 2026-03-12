@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Uber</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* CARD */
+.card {
+    width: 250px;
+    border: 2px solid #ccc;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* IMAGE */
+.card img {
+    width: 180px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.card img:hover{
+    transform:translatex(30px);
+}
+
+/* INPUT */
+.card input {
+    width: 100%;
+    padding: 8px;
+    margin: 15px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+/* BUTTON */
+.card button {
+    width: 100%;
+    padding: 10px;
+    background-color: #555;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: black;
+}
+</style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2>Uber</h2>
+    </nav>
+
+    <!-- CARDS -->
+    <div class="container">
+
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/a1/e0/50/a1e0504d21b588113f3e9571dc9f2c02.jpg" alt="Bike">
+            <input type="number" placeholder="Enter KM" id="bike">
+            <button onclick="bike()">Book now</button>
+        </div>
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/2c/5e/14/2c5e1485755e664bcf7614cc4d492003.jpg" alt="Auto">
+            <input type="number" placeholder="Enter KM" id="auto">
+            <button onclick="auto()">Book now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://imgd.aeplcdn.com/664x374/n/xsoupsa_1476828.jpg?q=80" alt="Car">
+            <input type="number" placeholder="Enter KM" id="car">
+            <button onclick="car()">Book now</button>
+            <script>
+                function bike(){
+    let km=document.getElementById("bike").value 
+    let price=20
+    alert(km*price) 
+
+}
+function auto(){
+    let km=document.getElementById("auto").value 
+    let price=40
+    alert(km*price) 
+
+}
+function car(){
+    let km=document.getElementById("car").value 
+    let price=80
+    alert(km*price) 
+
+}
+            </script>
+        </div>
+
+    </div>
+    <script src="uber.js"></script>
+
+</body>
+</html>
